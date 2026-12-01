@@ -14,7 +14,7 @@
 <path d="M44 161H405" stroke="#73918a"/>
 <text x="44" y="198" font-size="15">12 grooves · one per month</text>
 <text x="44" y="222" font-size="15">Gold flecks mark active days</text>
-<text x="44" y="279" font-size="13" letter-spacing="1.2">Dec 2025 — Nov 2026</text></g>
+<text x="44" y="279" font-size="13" letter-spacing="1.2">Jan 2026 — Dec 2026</text></g>
 <g transform="translate(624 160)"><circle r="142" fill="#0a191b"/>
 <g class="disc"><circle r="137" fill="url(#wax)" stroke="#555d58"/>
 <circle r="125" fill="none" stroke="#555957" stroke-width=".85"/>
@@ -29,19 +29,17 @@
 <circle r="71" fill="none" stroke="#555957" stroke-width=".85"/>
 <circle r="65" fill="none" stroke="#555957" stroke-width=".85"/>
 <circle r="59" fill="none" stroke="#555957" stroke-width=".85"/>
-<circle cx="0.00" cy="-125.00" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="-112.23" cy="55.05" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="-117.63" cy="-18.02" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="75.06" cy="67.58" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="-41.08" cy="92.27" r="1.84" fill="#ffdc90" opacity="0.74"/>
-<circle cx="-9.61" cy="94.51" r="2.68" fill="#ffdc90" opacity="1.00"/>
-<circle cx="-28.44" cy="90.64" r="1.84" fill="#ffdc90" opacity="0.74"/>
-<circle cx="-46.10" cy="83.06" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="34.68" cy="-47.73" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="43.85" cy="-39.48" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="51.10" cy="-29.50" r="2.68" fill="#ffdc90" opacity="1.00"/>
-<circle cx="-56.11" cy="-18.23" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="-51.10" cy="-29.50" r="2.68" fill="#ffdc90" opacity="1.00"/>
+<circle cx="-123.56" cy="-18.93" r="1.42" fill="#ffdc90" opacity="0.61"/>
+<circle cx="79.52" cy="71.60" r="1.42" fill="#ffdc90" opacity="0.61"/>
+<circle cx="-43.52" cy="97.75" r="1.84" fill="#ffdc90" opacity="0.74"/>
+<circle cx="-10.22" cy="100.48" r="2.68" fill="#ffdc90" opacity="1.00"/>
+<circle cx="-30.24" cy="96.37" r="1.84" fill="#ffdc90" opacity="0.74"/>
+<circle cx="-49.02" cy="88.31" r="1.42" fill="#ffdc90" opacity="0.61"/>
+<circle cx="38.21" cy="-52.59" r="1.42" fill="#ffdc90" opacity="0.61"/>
+<circle cx="48.30" cy="-43.49" r="1.42" fill="#ffdc90" opacity="0.61"/>
+<circle cx="56.29" cy="-32.50" r="2.68" fill="#ffdc90" opacity="1.00"/>
+<circle cx="-61.82" cy="-20.09" r="1.42" fill="#ffdc90" opacity="0.61"/>
+<circle cx="-56.29" cy="-32.50" r="2.68" fill="#ffdc90" opacity="1.00"/>
 <circle r="45" fill="#e6a85b"/>
 <path d="M-39 -16 Q0 -49 39 -16 Q0 -32 -39 -16Z" fill="#943e32"/>
 <text y="25" text-anchor="middle" font-family="monospace" font-size="9" letter-spacing="2" fill="#472b20">SIDE A</text>
