@@ -31,15 +31,19 @@
 <circle r="59" fill="none" stroke="#555957" stroke-width=".85"/>
 <circle cx="-123.56" cy="-18.93" r="1.42" fill="#ffdc90" opacity="0.61"/>
 <circle cx="79.52" cy="71.60" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="-43.52" cy="97.75" r="1.84" fill="#ffdc90" opacity="0.74"/>
-<circle cx="-10.22" cy="100.48" r="2.68" fill="#ffdc90" opacity="1.00"/>
-<circle cx="-30.24" cy="96.37" r="1.84" fill="#ffdc90" opacity="0.74"/>
+<circle cx="-43.52" cy="97.75" r="1.42" fill="#ffdc90" opacity="0.61"/>
+<circle cx="-10.22" cy="100.48" r="2.26" fill="#ffdc90" opacity="0.87"/>
+<circle cx="-30.24" cy="96.37" r="1.42" fill="#ffdc90" opacity="0.61"/>
 <circle cx="-49.02" cy="88.31" r="1.42" fill="#ffdc90" opacity="0.61"/>
+<circle cx="40.56" cy="-58.27" r="2.68" fill="#ffdc90" opacity="1.00"/>
+<circle cx="51.46" cy="-48.92" r="2.26" fill="#ffdc90" opacity="0.87"/>
+<circle cx="34.46" cy="62.08" r="1.84" fill="#ffdc90" opacity="0.74"/>
+<circle cx="-46.25" cy="53.87" r="1.42" fill="#ffdc90" opacity="0.61"/>
 <circle cx="38.21" cy="-52.59" r="1.42" fill="#ffdc90" opacity="0.61"/>
 <circle cx="48.30" cy="-43.49" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="56.29" cy="-32.50" r="2.68" fill="#ffdc90" opacity="1.00"/>
+<circle cx="56.29" cy="-32.50" r="1.84" fill="#ffdc90" opacity="0.74"/>
 <circle cx="-61.82" cy="-20.09" r="1.42" fill="#ffdc90" opacity="0.61"/>
-<circle cx="-56.29" cy="-32.50" r="2.68" fill="#ffdc90" opacity="1.00"/>
+<circle cx="-56.29" cy="-32.50" r="1.84" fill="#ffdc90" opacity="0.74"/>
 <circle r="45" fill="#e6a85b"/>
 <path d="M-39 -16 Q0 -49 39 -16 Q0 -32 -39 -16Z" fill="#943e32"/>
 <text y="25" text-anchor="middle" font-family="monospace" font-size="9" letter-spacing="2" fill="#472b20">SIDE A</text>
