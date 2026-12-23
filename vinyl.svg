@@ -55,6 +55,7 @@
 <circle cx="-28.63" cy="51.59" r="1.84" fill="#ffdc90" opacity="0.74"/>
 <circle cx="-38.43" cy="44.77" r="1.42" fill="#ffdc90" opacity="0.61"/>
 <circle cx="-46.66" cy="36.11" r="1.84" fill="#ffdc90" opacity="0.74"/>
+<circle cx="-52.97" cy="25.98" r="1.42" fill="#ffdc90" opacity="0.61"/>
 <circle r="45" fill="#e6a85b"/>
 <path d="M-39 -16 Q0 -49 39 -16 Q0 -32 -39 -16Z" fill="#943e32"/>
 <text y="25" text-anchor="middle" font-family="monospace" font-size="9" letter-spacing="2" fill="#472b20">SIDE A</text>
